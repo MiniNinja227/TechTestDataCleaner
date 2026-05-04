@@ -1,0 +1,34 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "TechTestDataCleaner",
+    "version": "1.0"
+  },
+  "paths": {
+    "/cleaned-records": {
+      "get": {
+        "tags": [
+          "TechTestDataCleaner"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/invalid-records": {
+      "get": {
+        "tags": [
+          "TechTestDataCleaner"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}
